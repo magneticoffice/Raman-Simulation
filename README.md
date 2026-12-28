@@ -23,9 +23,13 @@ User manual: [PDF](Raman_User_Manual_EN.pdf) · [Word](Raman_User_Manual_EN.docx
 
 使用手冊：[PDF](Raman_%E4%BD%BF%E7%94%A8%E6%89%8B%E5%86%8A_%E4%B8%AD%E6%96%87.pdf) · [Word](Raman_%E4%BD%BF%E7%94%A8%E6%89%8B%E5%86%8A_%E4%B8%AD%E6%96%87.docx)
 
-## Authors
+## Authors and use
 
 Chun-Yi Cheng  
 Magnetic and Energy Materials Laboratory, Department of Physics, National Central University, Taiwan
 
 [實驗室網站](https://sites.google.com/view/magneticenergylab/)
+
+Commercial use is prohibited under the terms stated in the program.
+
+依程式內所載條款，不得作商業用途。
