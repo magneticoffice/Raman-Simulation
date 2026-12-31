@@ -1,6 +1,6 @@
 # Raman Simulation
 
-**Raman Simulation v2.0** · Raman spectrum fitting and sequential analysis.
+**Raman Simulation v2.1.1** · Raman spectrum fitting and sequential analysis.
 
 ## Quick start
 
