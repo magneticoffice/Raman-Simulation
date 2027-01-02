@@ -2,6 +2,8 @@
 
 **Raman Simulation v2.1.1** · Raman spectrum fitting and sequential analysis.
 
+**Updated 2027-01-02:** new window interface (LabWeb beta 2.7) with corrections to file import and export, autosave, and the Stop button. Work autosaved by the former interface is not shown in the new one, but project files saved with "Export project" can be imported. The manuals still show the former interface. The former version remains in the commit history.
+
 ## Quick start
 
 1. Choose [Raman_Simulation_En.html](Raman_Simulation_En.html) for English or [Raman_Simulation_Zh.html](Raman_Simulation_Zh.html) for Traditional Chinese. On GitHub, select **Download raw file**. You can also use **Code → Download ZIP** and extract the archive.
@@ -16,6 +18,8 @@ Both files contain the same application with different default languages. The bu
 User manual: [PDF](Raman_User_Manual_EN.pdf) · [Word](Raman_User_Manual_EN.docx)
 
 ## 繁體中文
+
+**2027-01-02 更新**：改為新的視窗介面（LabWeb beta 2.7），並修正檔案匯入與匯出、自動存檔及停止按鈕的問題。舊介面自動存檔的內容不會出現在新介面；用「匯出專案」存下的專案檔可以匯入。使用手冊仍是舊介面的畫面。舊版保留在版本紀錄（commit history）中。
 
 匯入拉曼光譜後進行平滑、背景建模與多峰擬合（Gaussian、Lorentzian、pseudo-Voigt），並可依溫度或雷射功率作序列擬合，繪出峰位、峰寬與面積的變化。
 
